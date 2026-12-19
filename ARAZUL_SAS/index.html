@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<!-- Indica que este documento utiliza HTML5 -->
+<html lang="es">
+
+<!-- HEAD: contiene información de configuración de la página -->
+<head>
+
+    <!-- Permite utilizar caracteres especiales como ñ y tildes -->
+    <meta charset="UTF-8">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Estación de Servicio Arazul SAS</title>
+
+    <!-- Conecta el archivo CSS que contiene los estilos visuales -->
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<!-- BODY: contiene todo lo que el usuario ve en la página -->
+<body>
+
+    <!-- HEADER: encabezado principal de la página -->
+    <header class="encabezado">
+
+        <!-- LOGO de la empresa -->
+        <!-- src indica la ubicación de la imagen y alt describe su contenido -->
+        <img class="logo"
+             src="IMAGENES/LOGO ARAZUL.PNG"
+             alt="Logo Arazul">
+
+        <!-- H1: título principal de la página -->
+        <h1>Bienvenidos a Arazul SAS</h1>
+
+    </header>
+
+    <!-- MAIN: contiene el contenido principal de la página -->
+    <main>
+
+        <!-- SECTION: primera sección informativa -->
+        <section class="seccion">
+
+            <!-- Imagen de la estación de servicio -->
+            <img class="imagen-principal"
+                 src="IMAGENES/FOTO EDS.jpeg"
+                 alt="Foto de la estación">
+
+            <!-- DIV: agrupa los textos de esta sección -->
+            <div class="texto">
+
+                <!-- H2: subtítulo de la sección -->
+                <h2>Comprometidos con nuestros clientes</h2>
+
+                <!-- P: párrafo con información de la empresa -->
+                <p>
+                    Somos una estación de servicio comprometida con nuestros
+                    clientes. Trabajamos para ofrecer atención amable,
+                    confianza y calidad en cada servicio.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Segunda sección informativa de la página -->
+        <section class="seccion">
+
+            <!-- Imagen de una promoción de Arazul -->
+            <img class="imagen-principal"
+                 src="IMAGENES/PROMOCION.jpeg"
+                 alt="Promoción Arazul">
+
+            <!-- Agrupa el título y el texto de la sección -->
+            <div class="texto">
+
+                <h2>Calidad y servicio para todos</h2>
+
+                <p>
+                    En Arazul SAS buscamos brindar una experiencia
+                    satisfactoria, ofreciendo beneficios y una atención
+                    oportuna a quienes nos visitan.
+                </p>
+
+            </div>
+
+
+             <!-- =================================
+             CARRUSEL DE IMÁGENES
+             ================================= -->
+
+        <section class="carrusel">
+
+            <h2>Conoce nuestra estación</h2>
+
+            <!-- Contenedor de la imagen -->
+            <div class="slider">
+
+                <img
+                    id="imagenSlider"
+                    src="IMAGENES/FOTO EDS.jpeg"
+                    alt="Fotografía de la estación Arazul"
+                >
+
+                <!-- Botón para retroceder -->
+                <button id="anterior" type="button">
+                    Anterior
+                </button>
+
+                <!-- Botón para avanzar -->
+                <button id="siguiente" type="button">
+                    Siguiente
+                </button>
+
+            </div>
+
+            <!-- Indicador de la imagen actual -->
+            <p id="contador">Imagen 1 de 2</p>
+
+        </section>
+
+        </section>
+
+        <!-- =================================
+     GESTOR DE PRODUCTOS
+     ================================= -->
+
+<section class="gestor">
+
+    <h2 id="tituloGestor">Administración de productos</h2>
+
+    <button id="cambiarColor" type="button">
+        Cambiar color del título
+    </button>
+
+    <div class="registro-producto">
+
+        <input
+            type="text"
+            id="nuevoProducto"
+            placeholder="Escribe el nombre del producto"
+        >
+
+        <button id="agregarProducto" type="button">
+            Agregar producto
+        </button>
+
+    </div>
+
+    <p id="contadorProductos">Total de productos: 0</p>
+
+    <ul id="listaProductos"></ul>
+
+    <p id="mensajeVacio">No hay productos registrados.</p>
+
+</section>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section class="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <!-- Información de ubicación de la estación -->
+            <p>
+                Estación de Servicio Arazul SAS
+                <br>
+                Alto de Gualanday
+            </p>
+
+            <!-- Enlace telefónico: permite llamar desde dispositivos compatibles -->
+            <p>
+                Teléfono:
+                <a href="tel:3134511854">313 451 1854</a>
+            </p>
+
+            <!-- Enlace de correo: permite abrir la aplicación de correo -->
+            <p>
+                Correo:
+                <a href="mailto:altogualanday@grupoarazul.com">
+                    altogualanday@grupoarazul.com
+                </a>
+            </p>
+
+        </section>
+
+        <!-- BOTÓN 1: su ID permite identificarlo desde JavaScript -->
+        <button id="saludar">Haz clic aquí</button>
+
+        <!-- BOTÓN 2: permite cambiar el título mediante JavaScript -->
+        <button id="cambiarTitulo">Cambiar título</button>
+
+    </main>
+
+<!-- VENTANA MODAL DE BIENVENIDA -->
+    <div id="ventanaEmergente" class="modal">
+
+        <!-- Contenido que aparecerá dentro de la ventana -->
+        <div class="contenido-modal">
+
+            <h2>¡Bienvenido a Arazul SAS!</h2>
+
+            <p>
+                Gracias por visitarnos.
+                Estamos comprometidos con brindarte
+                calidad, confianza y un excelente servicio.
+            </p>
+
+            <!-- Botón para cerrar la ventana -->
+            <button id="btnCerrar">Cerrar</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- VENTANA EMERGENTE PUBLICITARIA -->
+    <div id="ventanaPublicidad" class="modal-publicidad">
+
+        <!-- Contenido del anuncio -->
+        <div class="contenido-publicidad">
+
+            <!-- Botón para cerrar el anuncio -->
+            <button id="btnCerrarPublicidad">
+                Cerrar
+            </button>
+
+            <!-- Imagen de la promoción -->
+            <img
+                src="IMAGENES/PROMOCION.jpeg"
+                alt="Promoción de Arazul SAS"
+                class="imagen-publicidad"
+            >
+
+            <h2>¡Tenemos promociones para ti!</h2>
+
+            <p>
+                Visítanos y conoce los beneficios
+                que Arazul SAS tiene para nuestros clientes.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Conecta el archivo JavaScript que contiene las acciones de los botones -->
+    <script src="script.js"></script>
+
+</body>
+
+<!-- Cierre del documento HTML -->
+</html>
+
